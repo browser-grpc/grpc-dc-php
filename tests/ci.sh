@@ -1,4 +1,4 @@
-# Generated PHP package checks for v0.56.1
+# Generated PHP package checks for v0.57.0
 set -euo pipefail
 find lib tests -name '*.php' -print0 | xargs -0 -n 1 php -l
 composer validate --strict
